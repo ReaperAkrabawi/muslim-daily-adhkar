@@ -6,10 +6,10 @@ After you push this repo and enable Pages, your privacy policy URL will be:
 https://YOUR_GITHUB_USERNAME.github.io/REPO_NAME/privacy-policy.html
 ```
 
-Example (if username is `reaper990` and repo is `muslim-daily-adhkar`):
+Example (repo `muslim-daily-adhkar`):
 
 ```text
-https://reaper990.github.io/muslim-daily-adhkar/privacy-policy.html
+https://reaperakrabawi.github.io/muslim-daily-adhkar/privacy-policy.html
 ```
 
 ## Enable GitHub Pages
